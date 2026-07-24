@@ -19,6 +19,8 @@ checkpoints/
 └── prognosis_ensemble.pth
 ```
 
+Model weights can be downloaded from [here](https://drive.google.com/drive/folders/1Y1KOMgtcB96VkeP4GprTHqe1SsDtlULP?usp=drive_link).
+
 Run inference on a preprocessed surgical video:
 
 ```bash
